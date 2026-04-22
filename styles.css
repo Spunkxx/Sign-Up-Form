@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+.main-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Left Side */
+.left-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background-image: url("images/don-kaveen-NFbwes_e-jI-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  width: 40%;
+}
+
+.logo {
+  background-color: rgba(0, 0, 0, 0.7);
+  width: 100%;
+  margin-top: 30vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.5rem 0;
+}
+
+.logo img {
+  height: 48px;
+  width: 48px;
+}
+
+.logo span {
+  color: #ffb347;
+  font-size: 40px;
+  /* font-weight: 200; */
+  letter-spacing: 1.5rem;
+  font-family: "Rubik Dirt", system-ui;
+  font-weight: 400;
+}
+
+.credits {
+  padding: 1rem;
+  color: #edeae4;
+  font-size: 16px;
+}
+
+.credits a {
+  color: #ffb347;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.credits a:hover {
+  text-decoration: underline;
+}
+
+/* Right Side */
+.main-content {
+  flex: 1;
+  /* display: flex; */
+  background-color: beige;
+}
+
+.intro-text {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  padding: 5rem 4rem 2rem 4rem;
+}
+
+.intro-text h1 {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #2b2b2b;
+  margin-bottom: 20px;
+}
+
+.intro-text p {
+  font-size: 20px;
+  font-weight: 500px;
+  letter-spacing: 1.5px;
+  color: #2b2b2b;
+  margin-bottom: 20px;
+  padding-right: 10px;
+}
+
+.intro-text span {
+  letter-spacing: 1.5px;
+  font-size: 18px;
+  font-style: italic;
+}
+
+.form-content {
+  /* display: flex; */
+  flex-direction: column;
+  flex-wrap: wrap;
+  background-color: aliceblue;
+  padding: 2rem 4rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-content legend {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.2rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.form-field label {
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  color: #555;
+  margin-bottom: 0.25rem;
+}
+
+.form-field input {
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 0.75rem;
+  font-size: 1rem;
+}
+
+.form-field input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 4px rgba(59, 130, 246, 0.5);
+}
+
+.form-field input:user-invalid {
+  border-color: #ef4444;
+  box-shadow: 0 0 4px rgba(239, 68, 68, 0.5);
+}
+
+.form-content fieldset {
+  border: none;
+  padding: 0;
+}
+
+.submit-section {
+  margin-top: 2rem;
+  padding-left: 65px;
+}
+
+.submit-section button {
+  background-color: #3d352a;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.submit-section p {
+  margin-top: 1.5rem;
+}
+
+.submit-section a {
+  color: #3d352a;
+  font-weight: bold;
+}

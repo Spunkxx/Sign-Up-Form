@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!--External Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <!-- Left Side -->
+      <div class="left-side">
+        <div class="logo">
+          <img src="/images/app_logo.png" alt="logo" />
+          <span>Vesper</span>
+        </div>
+        <p class="credits">
+          Photo by: <a href="/">Spunxxx</a> on
+          <a href="https://unsplash.com/">Unsplash</a>
+        </p>
+      </div>
+
+      <!-- Right Side -->
+      <div class="main-content">
+        <div class="intro-text">
+          <h1>Create Your Space. Define Your Story.</h1>
+          <p>
+            Step into a world where every detail matters — from the curve of a
+            chair to the warmth of your living room. Sign up today and unlock
+            exclusive access to thoughtfully crafted furniture and house designs
+            that turn ordinary spaces into extraordinary homes.
+          </p>
+          <span>Your home isn’t just a place — it’s a statement.</span>
+        </div>
+
+        <!-- Form Content -->
+        <form action="/#" method="post">
+          <div class="form-content">
+            <fieldset>
+              <legend>Let’s design it together.</legend>
+              <!-- <div class="form-container"> -->
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="firstname">First Name :</label>
+                  <input
+                    type="text"
+                    id="first_name"
+                    name="first_name"
+                    placeholder=" "
+                    required
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="firstname">Last Name :</label>
+                  <input
+                    type="text"
+                    id="last_name"
+                    name="last_name"
+                    placeholder=" "
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="Email">Email :</label>
+                  <input
+                    type="email"
+                    id="email_address"
+                    name="email_address"
+                    placeholder=" "
+         
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="Phone ">Phone Number:</label>
+                  <input
+                    type="tel"
+                    id="phone_number"
+                    name="phone_number"
+                    placeholder=" "
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="Password">Password :</label>
+                  <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder=" "
+                    required
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="Confirm_password">Phone Number:</label>
+                  <input
+                    type="password"
+                    id="confirm_password"
+                    name="confirm_password"
+                    placeholder=" "
+                    required
+                  />
+                </div>
+              </div>
+            </fieldset>
+          </div>
+            <div class="submit-section">
+            <button type="submit">Create Account</button>
+            <p>Already have an account? <a href="#">Log in</a></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
